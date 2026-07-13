@@ -1,6 +1,4 @@
-# Playlist Manager
-playlist = []
-
+playlist = []       # lista goala
 
 playlist.append("Blinding Lights")
 playlist.append("Levitating")
